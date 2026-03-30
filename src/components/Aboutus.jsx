@@ -2,10 +2,10 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const team = [
-  { name: "Shubh Bhatnagar", role: "UI/UX Designer", img: "/images/aman.jpg" },
-  { name: "Aishwarey Maheshwari", role: "Front End Developer", img: "/images/aish.jpg" },
-  { name: "Jayesh P. Shukla", role: "Frontend Developer", img: "/images/jayesh.jpg" },
-  { name: "Ayush Parashari", role: "Backend Developer", img: "/images/ayush.jpg" },
+  { name: "Shubh Bhatnagar", role: "Frontend Developer", img: "/images/SHUBH PROFESSIONAL IMAGE.png" },
+  { name: "Aishwarey Maheshwari", role: "UI/UX Designer", img: "/images/aish.jpg" },
+  { name: "Jayesh P. Shukla", role: "Backend Developer", img: "/images/jayesh.jpg" },
+  { name: "Ayush Parashari", role: "Data Analyst", img: "/images/ayush.jpg" },
 ];
 
 const testimonials = [
@@ -65,7 +65,7 @@ const About = () => {
         >
           <h3 className="text-2xl sm:text-3xl font-bold text-blue-600 mb-4">Our Mission</h3>
           <p className="text-gray-700 leading-relaxed text-sm sm:text-base">
-            To revolutionize collaboration through an accessible, fair, and skill-powered community. 
+            To revolutionize collaboration through an accessible, fair, and skill-powered community.
             We connect talents, empower users, and help you grow while giving back.
           </p>
         </motion.div>
